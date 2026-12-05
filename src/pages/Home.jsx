@@ -199,7 +199,10 @@ function CarouselSlider({ items, prefix, title, description, linkUrl }) {
 
     if (!slides.length) return;
 
-    if (viewport.scrollLeft + viewport.clientWidth >= viewport.scrollWidth - 5) {
+    if (
+      viewport.scrollLeft + viewport.clientWidth >=
+      viewport.scrollWidth - 5
+    ) {
       setCurrentIndex(maxIdx);
       return;
     }
@@ -268,11 +271,7 @@ function CarouselSlider({ items, prefix, title, description, linkUrl }) {
                     <div className="relative flex flex-col text-gray-700 bg-gray-200 shadow-xl bg-clip-border rounded-xl h-full bg-opacity-50 backdrop-filter backdrop-blur-xl hover:bg-[#f5faf5] ring-1 ring-gray-300">
                       <div className="relative mx-4 mt-4 overflow-hidden text-white shadow-md bg-clip-border rounded-xl bg-blue-gray-500 shadow-blue-gray-500/40">
                         {item.link.startsWith("http") ? (
-                          <a
-                            href={item.link}
-                            target="_blank"
-                            rel="noreferrer"
-                          >
+                          <a href={item.link} target="_blank" rel="noreferrer">
                             <img
                               src={item.imgSrc}
                               alt={item.name}
@@ -475,17 +474,26 @@ export default function Home() {
                     This Project will be Retired Soon! And will be Merged into
                     the InzaTech Platform.
                   </h3>
-                  <div className="mt-1 text-sm text-green-600 dark:text-green-700 font-[Inter]">
-                    Nantinya, Proyek Inzaghi's Sites ini akan segera dihentikan,
-                    dan akan digabungkan ke dalam Platform InzaTech. Nantikan
-                    Kehadiran Plaform InzaTech yang akan menyediakan berbagai
-                    macam Layanan dan Fitur yang lebih lengkap, canggih, dan
-                    modern untuk memenuhi kebutuhan Anda di bidang Teknologi
-                    Informasi.
+                  <div class="mt-1 text-sm text-green-600 dark:text-green-700 font-[Inter]">
+                    Proyek Inzaghi's Sites tetap akan diteruskan hingga 2027,
+                    namun akan beralih ke Platform InzaTech Poshaf. InzaTech
+                    merupakan Platform Lanjutan dari Inzaghi's Sites dan
+                    Inzaghi's App yang akan menyediakan berbagai macam Layanan
+                    dan Fitur yang lebih lengkap, canggih, dan modern untuk
+                    memenuhi kebutuhan Anda di bidang Teknologi Informasi hingga
+                    Kebutuhan Sehari-hari. Klik di sini untuk beralih ke
+                    Platform InzaTech :
                   </div>
-                  <div className="mt-1 text-sm text-green-600 dark:text-green-700 font-bold font-[Inter]">
-                    Coming Soon in October 2026!
-                  </div>
+                  <br class="my-2" />
+                  <section class="group-button m-0">
+                    <a
+                      href="https://inzatech.netlify.app"
+                      target="_blank"
+                      class="btn btn-outline-light description-button"
+                    >
+                      Click here
+                    </a>
+                  </section>
                 </div>
               </div>
             </div>
