@@ -84,17 +84,23 @@
             <div
               class="mt-1 text-sm text-green-600 dark:text-green-700 font-[Inter]"
             >
-              Nantinya, Proyek Inzaghi's Sites ini akan segera dihentikan, dan
-              akan digabungkan ke dalam Platform InzaTech. Nantikan Kehadiran
-              Plaform InzaTech yang akan menyediakan berbagai macam Layanan
-              dan Fitur yang lebih lengkap, canggih, dan modern untuk memenuhi
-              kebutuhan Anda di bidang Teknologi Informasi.
+              Proyek Inzaghi's Sites tetap akan diteruskan hingga 2027, namun akan
+              beralih ke Platform InzaTech Poshaf. InzaTech merupakan Platform
+              Lanjutan dari Inzaghi's Sites dan Inzaghi's App yang akan menyediakan
+              berbagai macam Layanan dan Fitur yang lebih lengkap, canggih, dan
+              modern untuk memenuhi kebutuhan Anda di bidang Teknologi Informasi
+              hingga Kebutuhan Sehari-hari. Klik di sini untuk beralih ke Platform
+              InzaTech :
             </div>
-            <div
-              class="mt-1 text-sm text-green-600 dark:text-green-700 font-bold font-[Inter]"
-            >
-              Coming Soon in October 2026!
-            </div>
+            <br class="my-2" />
+            <section class="group-button m-0">
+              <a
+                href="https://inzatech.netlify.app"
+                target="_blank"
+                class="btn btn-outline-light description-button"
+                >Click here</a
+              >
+            </section>
           </div>
         </div>
       </div>
