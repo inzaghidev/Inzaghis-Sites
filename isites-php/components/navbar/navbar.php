@@ -144,7 +144,7 @@
                     </li>
                 </ul>
                 <div class="sign-in-button">
-                    <a href="<?php echo $pathToWebRoot.'../includes/signin.php'; ?>" class="main-button">Sign in</a>
+                    <a href="<?php echo $pathToWebRoot.'../includes/login-page.php'; ?>" class="main-button">Sign in</a>
                 </div>
             </div>
         </div>

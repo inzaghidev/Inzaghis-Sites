@@ -20,14 +20,14 @@
                 </div>
                 <div class="submitbtn">
                     <button type="submit" class="signinbtn">Sign in</button>
-                    <button class="registerbtn" onclick="handleRegister()" href="../includes/register-form.php">Register</button>
+                    <button class="registerbtn" onclick="handleRegister()" href="../includes/register-page.php">Register</button>
                 </div>
             </div>
         </form>
     </div>
     <script>
         function handleRegister() {
-            document.getElementById('authForm').action = '../includes/register-form.php';
+            document.getElementById('authForm').action = '../includes/register-page.php';
             document.getElementById('authForm').submit();
         }
     </script>
