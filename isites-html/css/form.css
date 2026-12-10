@@ -1,170 +1,365 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap");
+/* Registration Page (Bootstrap 4 + Normal CSS) */
 
-body {
-  font-family: Inter, Helvetica Neue, Helvetica, sans-serif;
-  background-color: white;
+.login-page-wrapper {
+  font-family: sans-serif;
+  padding: 1rem;
 }
 
-.container {
-  padding: 50px;
-  background-color: #d0e1d9;
-  max-width: 960px;
-  margin-right: auto;
-  margin-left: auto;
+@media (min-width: 576px) {
+  .login-page-wrapper {
+    min-height: 100vh;
+  }
 }
 
-input[type="text"],
-input[type="password"],
-textarea {
-  width: 98%;
-  padding: 15px;
-  margin: 5px 0 22px 0;
+.login-card {
+  background-color: #ffffff;
+  max-width: 28rem;
+  width: 100%;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 0 0 1px #22c55e;
+}
+
+.login-logo {
+  margin-bottom: 3rem;
+}
+
+.login-logo a {
   display: inline-block;
-  border: none;
-  background: #f1f1f1;
-  border-radius: 5px;
 }
 
-input[type="text"]:focus,
-input[type="password"]:focus {
-  background-color: orange;
-  outline: none;
+.login-logo-img {
+  width: 10rem;
+  height: auto;
+  display: inline-block;
 }
 
-/*div {
-  padding: 10px 0;
-}*/
-
-hr {
-  border: 1px solid #f1f1f1;
-  margin-bottom: 25px;
+.login-field-group {
+  margin-bottom: 1.5rem;
 }
 
-.signinbtn {
-  background-color: green;
-  color: white;
-  padding: 16px 20px;
-  margin: 8px 0;
-  border: none;
-  cursor: pointer;
-  opacity: 0.9;
-  border-radius: 5px;
+.login-label {
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  margin-bottom: 0.5rem;
+  display: block;
 }
 
-.registerbtn {
-  background-color: green;
-  color: white;
-  padding: 16px 20px;
-  margin: 8px 0;
-  border: none;
-  cursor: pointer;
-  opacity: 0.9;
-  border-radius: 5px;
+.login-input.form-control {
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  width: 100%;
+  height: auto;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
 }
 
-.cancelbtn {
-  background-color: red;
-  color: white;
-  padding: 16px 20px;
-  margin: 8px 0;
-  border: none;
-  cursor: pointer;
-  opacity: 0.9;
-  border-radius: 5px;
-}
-
-.submitbtn {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.signinbtn:hover {
+.login-input.form-control::placeholder {
+  color: #9ca3af;
   opacity: 1;
 }
 
-.registerbtn:hover {
+.login-input.form-control:focus {
+  color: #1f2937;
+  background-color: #ffffff;
+  border-color: #22c55e;
+  outline: 2px solid #22c55e;
+  outline-offset: -1px;
+  box-shadow: none;
+}
+
+.login-checkbox {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  accent-color: #16a34a;
+  border: 1px solid #d1d5db;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.login-checkbox:focus {
+  outline: 2px solid #22c55e;
+  outline-offset: 2px;
+}
+
+.login-checkbox-label {
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  margin-left: 0.75rem;
+  margin-bottom: 0;
+  display: block;
+}
+
+.login-submit-wrapper {
+  margin-top: 3rem !important;
+}
+
+.login-submit-btn {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  border-radius: 0.375rem;
+  color: #ffffff;
+  background-color: #16a34a;
+  border: 0;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.login-submit-btn:hover {
+  color: #ffffff;
+  background-color: #15803d;
+}
+
+.login-submit-btn:focus,
+.login-submit-btn.focus {
+  color: #ffffff;
+  background-color: #15803d;
+  outline: none;
+  box-shadow: none;
+}
+
+.login-footer-text {
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.login-link {
+  display: inline;
+  color: #16a34a;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 0.25rem;
+}
+
+.login-link:hover {
+  color: #16a34a;
+  text-decoration: underline;
+}
+
+.register-page-wrapper {
+  font-family: sans-serif;
+}
+
+.register-banner {
+  background: linear-gradient(to right, #16a34a, #4ade80);
+  min-height: 180px;
+  padding: 1rem;
+}
+
+@media (min-width: 576px) {
+  .register-banner {
+    padding: 1.5rem;
+  }
+}
+
+.register-banner-title {
+  color: #ffffff;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  font-family: sans-serif;
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+}
+
+@media (min-width: 576px) {
+  .register-banner-title {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
+.register-card-container {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-bottom: 1rem;
+  margin-top: -5rem;
+}
+
+.register-card {
+  background-color: #ffffff;
+  max-width: 36rem;
+  width: 100%;
+  box-shadow: 0 2px 10px -3px rgba(6, 81, 237, 0.3);
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+
+@media (min-width: 576px) {
+  .register-card {
+    padding: 2rem;
+  }
+}
+
+.register-title-wrapper {
+  margin-bottom: 3rem;
+}
+
+.register-title {
+  color: #15803d;
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.register-field-spacing {
+  margin-top: 2rem;
+}
+
+.register-label {
+  color: #1f2937;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.register-input.form-control {
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  width: 100%;
+  height: auto;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  padding: 0.75rem 2.25rem 0.75rem 1rem;
+  border-radius: 0.375rem;
+}
+
+.register-input.form-control::placeholder {
+  color: #9ca3af;
   opacity: 1;
 }
 
-.box {
-  position: relative;
+.register-input.form-control:focus {
+  color: #1f2937;
+  background-color: #ffffff;
+  border-color: #22c55e;
+  outline: 2px solid #22c55e;
+  outline-offset: -1px;
+  box-shadow: none;
 }
 
-.box select {
-  background-color: #0563af;
-  color: white;
-  padding: 12px;
-  width: 200px;
-  border: none;
-  font-size: 14px;
-  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
-  -webkit-appearance: button;
-  appearance: button;
-  outline: none;
-  border-radius: 8px;
+.register-input-icon {
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  right: 0.5rem;
 }
 
-.box:hover::before {
-  color: rgba(255, 255, 255, 0.6);
-  background-color: rgba(255, 255, 255, 0.2);
-}
-
-.box select option {
-  padding: 30px;
-}
-
-.radiocontainer {
-  position: relative;
-  padding-left: 35px;
-  margin-bottom: 12px;
-  cursor: pointer;
-  font-size: 18px;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-
-/* Hide the browser's default radio button */
-.radiocontainer input {
-  opacity: 0;
+.register-input-icon-pointer {
   cursor: pointer;
 }
 
-.radiocontainer:hover input ~ .checkmark {
-  background-color: #ccc;
+.register-checkbox {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  border-radius: 0.25rem;
+  accent-color: #16a34a;
+  cursor: pointer;
 }
 
-.radiocontainer input:checked ~ .checkmark {
-  background-color: #2196f3;
+.register-checkbox-label {
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  margin-left: 0.75rem;
+  margin-bottom: 0;
+  display: block;
 }
 
-.checkmark {
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 20px;
-  width: 20px;
-  background-color: #eee;
-  border-radius: 50%;
+.register-submit-btn {
+  width: 100%;
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border-radius: 0.375rem;
+  color: #ffffff;
+  background-color: #16a34a;
+  border: 0;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.checkmark:after {
-  content: "";
-  position: absolute;
-  display: none;
+.register-submit-btn:hover {
+  color: #ffffff;
+  background-color: #15803d;
 }
 
-input[type="date"] {
-  background-color: #74e3f1;
-  color: black;
-  padding: 12px;
-  width: 200px;
-  border: none;
-  font-size: 14px;
-  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
-  -webkit-appearance: button;
-  appearance: button;
+.register-submit-btn:focus,
+.register-submit-btn.focus {
+  color: #ffffff;
+  background-color: #15803d;
   outline: none;
-  border-radius: 8px;
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.register-submit-btn a,
+.register-submit-btn a:hover,
+.register-submit-btn a:active {
+  color: #ffffff;
+  font-size: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.register-footer-text {
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.register-link {
+  display: inline;
+  color: #16a34a;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 0.25rem;
+}
+
+.register-link:hover {
+  color: #16a34a;
+  text-decoration: underline;
 }
