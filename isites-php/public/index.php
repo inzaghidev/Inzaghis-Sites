@@ -95,7 +95,7 @@
             <br class="my-2" />
             <section class="group-button m-0">
               <a
-                href="https://inzatech.netlify.app"
+                href="https://inzatech.poshaf.workers.dev"
                 target="_blank"
                 class="btn btn-outline-light description-button"
                 >Click here</a
