@@ -457,6 +457,36 @@ svg:not(:root) {
   box-shadow: none;
 }
 
+.inzaghisdev-github-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.25rem;
+  border: 2px solid #a855f7;
+  border-radius: 12px;
+  background-color: #111827;
+  box-shadow:
+    0 0 0 3px #fff,
+    0 0 0 5px #a855f7;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.inzaghisdev-github-link:hover {
+  background-color: #1f2937;
+  color: #fff;
+  text-decoration: none;
+}
+
+.inzaghisdev-github-link:focus-visible {
+  outline: 2px solid #a855f7;
+  outline-offset: 6px;
+}
+
 .group-wrapper {
   display: flex;
   justify-content: center;
@@ -3047,4 +3077,3 @@ svg:not(:root) {
   background-color: #2563eb;
   border-radius: 9999px;
 }
-
