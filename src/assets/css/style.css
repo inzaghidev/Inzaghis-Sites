@@ -1231,13 +1231,6 @@ svg:not(:root) {
   font-family: var(--font-family);
 }
 
-.inzaghis-group-container {
-  justify-content: space-between;
-  align-items: center;
-  margin-top: var(--margin-top-20);
-  display: flex;
-}
-
 .inzaghis-blog {
   height: auto;
   display: flex;
@@ -1955,12 +1948,6 @@ svg:not(:root) {
     margin-left: 10px;
     margin-right: 10px;
     font-family: var(--font-family);
-  }
-
-  .inzaghis-group-container {
-    justify-content: space-between;
-    align-items: center;
-    margin-top: var(--margin-top-20);
   }
 
   .inzaghis-group-network {
@@ -2765,13 +2752,6 @@ svg:not(:root) {
     margin-left: 10px;
     margin-right: 10px;
     font-family: var(--font-family);
-  }
-
-  .inzaghis-group-container {
-    justify-content: space-between;
-    align-items: center;
-    margin-top: var(--margin-top-20);
-    display: block;
   }
 
   .inzaghis-group-button {
