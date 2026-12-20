@@ -207,15 +207,21 @@ export default function InzaghisDev() {
                           </span>
                           <span>★ {repo.stargazers_count || 0}</span>
                           <span>
+                            Created at:{" "}
+                            {repo.created_at
+                              ? new Date(repo.created_at).toLocaleDateString()
+                              : "Unknown"}
+                          </span>
+                          <span>
                             Updated on:{" "}
                             {repo.updated_at
                               ? new Date(repo.updated_at).toLocaleDateString()
                               : "Unknown"}
                           </span>
                           <span>
-                            Created at:{" "}
-                            {repo.created_at
-                              ? new Date(repo.created_at).toLocaleDateString()
+                            Latest push:{" "}
+                            {repo.updated_at
+                              ? new Date(repo.pushed_at).toLocaleDateString()
                               : "Unknown"}
                           </span>
                         </p>

@@ -462,12 +462,9 @@ svg:not(:root) {
   align-items: center;
   justify-content: center;
   padding: 0.5rem 1.25rem;
-  border: 2px solid #a855f7;
+  border: 2px solid;
   border-radius: 12px;
   background-color: #111827;
-  box-shadow:
-    0 0 0 3px #fff,
-    0 0 0 5px #a855f7;
   color: #fff;
   font-size: 18px;
   font-weight: 700;
@@ -485,6 +482,12 @@ svg:not(:root) {
 .inzaghisdev-github-link:focus-visible {
   outline: 2px solid #a855f7;
   outline-offset: 6px;
+}
+
+.inzaghisdev-github-link:focus {
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 4px #a855f7;
 }
 
 .group-wrapper {
