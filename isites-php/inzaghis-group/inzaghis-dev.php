@@ -85,7 +85,7 @@
                   description.textContent = repo.description || "No description provided.";
                   const metadata = document.createElement("p");
                   metadata.className = "mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500";
-                  metadata.textContent = (repo.language || "Language not specified") + "  |  ★ " + repo.stargazers_count + "  |  Updated on: " + new Date(repo.updated_at).toLocaleDateString() + "  |  Created at: " + new Date(repo.created_at).toLocaleDateString();
+                  metadata.textContent = (repo.language || "Language not specified") + "  |  ★ " + repo.stargazers_count + "  |  Created at: " + new Date(repo.created_at).toLocaleDateString() + "  |  Updated on: " + new Date(repo.updated_at).toLocaleDateString() + "  |  Latest push: " + new Date(repo.pushed_at).toLocaleDateString();
                   card.append(title, description, metadata);
                   list.appendChild(card);
                 });
