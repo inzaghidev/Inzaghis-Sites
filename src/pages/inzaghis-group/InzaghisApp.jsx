@@ -14,7 +14,7 @@ export default function InzagisApp() {
         <div className="slider-container page-wrapper inzagroup-pages">
           <h1 className="my-4 page-title">📱 Inzaghi's App</h1>
           <div className="text-container mb-8">
-            <p className="text-description">
+            <p className="text-description mb-4">
               Inzaghi's App merupakan Aplikasi Konten-konten yang menyajikan
               apapun dengan Tampilan Versi Mobile dari Inzaghi's Sites, seperti
               Inzaghi's Blog, Inzaghi's Media, dan Inzaghi's Group. Nantinya,
