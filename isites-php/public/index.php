@@ -121,7 +121,7 @@
           <li class="list-group-item card-body">
             <div class="text-black row -mx-1">
               <h3 class="col-7 col-sm-8 col-md-9 col-lg-10">
-                ⬇️ Master (Old UI)
+                ⬇️ Old Legacy (Old UI)
               </h3>
               <section class="group-button col-5 col-sm-4 col-md-3 col-lg-2">
                 <a
