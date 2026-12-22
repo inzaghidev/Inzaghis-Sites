@@ -182,7 +182,7 @@
                   />
                   <span
                     class="text-2xl ml-3 text-gray-700 font-bold font-[Inter]"
-                    >Master (Old UI)</span
+                    >Old Legacy (Old UI)</span
                   >
                 </div>
                 <button type="button">

@@ -8,7 +8,7 @@
     <div class="container-top"></div>
     <section class="inzaghis-group-pages inzaghisarchives-slider">
       <div class="page-wrapper inzagroup-pages">
-        <h1 class="my-4 page-title">Inzaghi's Archives</h1>
+        <h1 class="my-4 page-title">🗃️ Inzaghi's Archives</h1>
         <div class="bg-white shadow-xl rounded-lg p-6 ring-1 ring-blue-600 p-6">
           <div class="card-apps">
             <h2 class="text-4xl font-bold mb-4 font-[Inter]">Description</h2>

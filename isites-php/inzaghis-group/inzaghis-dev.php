@@ -8,7 +8,7 @@
     <div class="container-top"></div>
     <section class="inzaghis-group-pages inzaghisdev-slider">
       <div class="page-wrapper inzagroup-pages">
-        <h1 class="my-4 page-title">Inzaghi's Dev</h1>
+        <h1 class="my-4 page-title">🧑‍💻 Inzaghi's Dev</h1>
         <div
           class="bg-white shadow-xl rounded-lg p-6 ring-1 ring-purple-400 p-6"
         >
