@@ -571,7 +571,7 @@ export default function Home() {
                           height="44"
                         />
                         <span className="text-2xl ml-3 text-gray-700 font-bold font-[Inter]">
-                          Master (Old UI)
+                          Old Legacy (Old UI)
                         </span>
                       </div>
                       <a

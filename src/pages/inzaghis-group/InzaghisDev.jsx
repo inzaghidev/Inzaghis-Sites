@@ -89,7 +89,7 @@ export default function InzaghisDev() {
       </Helmet>
       <section className="inzaghis-group-pages inzaghisdev-slider">
         <div className="page-wrapper inzagroup-pages">
-          <h1 className="my-4 page-title">Inzaghi's Dev</h1>
+          <h1 className="my-4 page-title">🧑‍💻 Inzaghi's Dev</h1>
           <div className="rounded-lg bg-white p-6 shadow-xl ring-1 ring-purple-400">
             <section
               className="text-slate-800"

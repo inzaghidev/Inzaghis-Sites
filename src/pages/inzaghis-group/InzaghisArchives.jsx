@@ -12,7 +12,7 @@ export default function InzagisArchives() {
       </Helmet>
       <section className="inzaghis-group-pages inzaghisarchives-slider">
         <div className="page-wrapper inzagroup-pages">
-          <h1 className="my-4 page-title">Inzaghi's Archives</h1>
+          <h1 className="my-4 page-title">🗃️ Inzaghi's Archives</h1>
           <div className="bg-white shadow-xl rounded-lg p-6 ring-1 ring-blue-600">
             <div className="card-apps">
               <h2 className="text-4xl font-bold mb-4 font-[Inter]">
