@@ -439,14 +439,16 @@ export default function Networks() {
                 berbentuk Zip (.zip dan .rar). File-file Dokumen yang disimpan
                 di Inzaghi's Archives untuk ditampilkan beberapa Layanan seperti
                 Inzaghi's Blog dan Inzaghi's Sites.
-              </p>
-              <section className="group-button mt-4">
                 <a
                   href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa"
-                  className="main-button"
                   target="_blank"
-                  rel="noreferrer"
+                  class="text-decoration-none text-blue-500 hover:text-blue-800 mt-2"
                 >
+                  🔗 Link Google Drive
+                </a>
+              </p>
+              <section class="group-button">
+                <a href="/inzaghis-group/inzaghis-archives" class="main-button">
                   Click here
                 </a>
               </section>
