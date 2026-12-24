@@ -343,7 +343,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://inzatech.netlify.app"
+                    href="https://inzatech.poshaf.workers.dev"
                     target="_blank"
                     className="text-indigo-600! transition hover:text-indigo-500! hover:opacity-75"
                   >
