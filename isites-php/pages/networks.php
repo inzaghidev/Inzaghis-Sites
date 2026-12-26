@@ -421,12 +421,15 @@
             Inzaghi's Dev merupakan kumpulan Proyek TI untuk menyimpan Kode
             Program seperti Website, Aplikasi Sederhana, Program-program
             Dasar, hingga API.
-          </p>
-          <section class="group-button">
             <a
               href="https://github.com/inzaghidev"
-              class="main-button"
               target="_blank"
+              class="text-decoration-none text-blue-500 hover:text-blue-800 mt-2"
+              >🔗 Link GitHub</a
+            >
+          </p>
+          <section class="group-button">
+            <a href="../inzaghis-group/inzaghis-dev.php" class="main-button"
               >Click here</a
             >
           </section>
@@ -478,12 +481,17 @@
             berbentuk Zip (.zip dan .rar). File-file Dokumen yang disimpan di
             Inzaghi's Archives untuk ditampilkan beberapa Layanan seperti
             Inzaghi's Blog dan Inzaghi's Sites.
+            <a
+              href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa"
+              target="_blank"
+              class="text-decoration-none text-blue-500 hover:text-blue-800 mt-2"
+              >🔗 Link Google Drive</a
+            >
           </p>
           <section class="group-button">
             <a
-              href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa"
+              href="../inzaghis-group/inzaghis-archives.php"
               class="main-button"
-              target="_blank"
               >Click here</a
             >
           </section>
