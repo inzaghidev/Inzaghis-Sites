@@ -192,7 +192,8 @@
                     class="dropdown-menu w-100"
                     aria-labelledby="dropdownMenuButton"
                   >
-                    <a class="dropdown-item" href="https://inzaghis-sites.vercel.app">Link</a>
+                    <a class="dropdown-item" href="https://inzaghis-sites.vercel.app">Link (Vercel)</a>
+                    <a class="dropdown-item" href="https://inzaghis-sites.pages.dev">Link (CF Pages)</a>
                     <a class="dropdown-item" target="_blank" href="https://github.com/inzaghidev/Inzaghis-Sites/tree/isites-react"
                       >Repository</a
                     >
