@@ -368,7 +368,7 @@ function CarouselSlider({ items, prefix, title, description, linkUrl }) {
   );
 }
 
-function BranchMenu({ liveUrl, repositoryUrl }) {
+function BranchMenu({ liveUrl, cloudflareUrl, repositoryUrl }) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -387,7 +387,8 @@ function BranchMenu({ liveUrl, repositoryUrl }) {
       </button>
       {open && (
         <div className="branchMenuDropdown">
-          <a href={liveUrl}>Link</a>
+          <a href={liveUrl}>{cloudflareUrl ? "Link (Vercel)" : "Link"}</a>
+          {cloudflareUrl && <a href={cloudflareUrl}>Link (CF Pages)</a>}
           <a href={repositoryUrl} target="_blank" rel="noreferrer">
             Repository
           </a>
@@ -626,6 +627,7 @@ export default function Home() {
                       </div>
                       <BranchMenu
                         liveUrl="https://inzaghis-sites.vercel.app"
+                        cloudflareUrl="https://inzaghis-sites.pages.dev"
                         repositoryUrl="https://github.com/inzaghidev/Inzaghis-Sites/tree/isites-react"
                       />
                     </div>

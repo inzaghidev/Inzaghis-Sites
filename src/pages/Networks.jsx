@@ -375,12 +375,18 @@ export default function Networks() {
                 Inzaghi's Dev merupakan kumpulan Proyek TI untuk menyimpan Kode
                 Program seperti Website, Aplikasi Sederhana, Program-program
                 Dasar, hingga API.
+                <a
+                  href="https://github.com/inzaghidev"
+                  target="_blank"
+                  class="text-decoration-none text-blue-500 hover:text-blue-800 mt-2"
+                >
+                  🔗 Link GitHub
+                </a>
               </p>
               <section className="group-button mt-4">
                 <a
-                  href="https://github.com/inzaghidev"
+                  href="/inzaghis-group/inzaghis-dev"
                   className="main-button"
-                  target="_blank"
                   rel="noreferrer"
                 >
                   Click here
