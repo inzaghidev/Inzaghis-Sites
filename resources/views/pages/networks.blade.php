@@ -345,12 +345,17 @@
           Inzaghi's Dev merupakan kumpulan Proyek TI untuk menyimpan Kode
           Program seperti Website, Aplikasi Sederhana, Program-program
           Dasar, hingga API.
+          <a
+            href="https://github.com/inzaghidev"
+            target="_blank"
+            class="text-decoration-none"
+            >🔗 Link GitHub</a
+          >
         </p>
         <section class="group-button">
           <a
-            href="https://github.com/inzaghidev"
+            href="{{ url('/inzaghis-dev') }}"
             class="main-button"
-            target="_blank"
             >Click here</a
           >
         </section>
