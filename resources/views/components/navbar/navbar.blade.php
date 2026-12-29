@@ -44,6 +44,7 @@
                             <a href="<?php echo $pathToWebRoot.'/portals/widgets'; ?>" class="dropdown-link">Widgets</a>
                             <a href="<?php echo $pathToWebRoot.'/portals/tech-tutorials'; ?>" class="dropdown-link">Technology Tutorials</a>
                             <a href="<?php echo $pathToWebRoot.'/portals/projects'; ?>" class="dropdown-link">IT Project Lists</a>
+                            <a href="<?php echo $pathToWebRoot.'/portals/language-portal'; ?>" class="dropdown-link">Language Portal</a>
                             <a href="<?php echo $pathToWebRoot.'/portals/career-portal'; ?>" class="dropdown-link">Career Portal</a>
                             <a href="<?php echo $pathToWebRoot.'/portals/learning-materials'; ?>" class="dropdown-link">Learning Materials</a>
                             <a href="<?php echo $pathToWebRoot.'/portals/entertainment-portal'; ?>" class="dropdown-link">Entertainment Portal</a>
