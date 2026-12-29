@@ -28,6 +28,7 @@ const menus = [
       { label: "Widgets", to: "/portals/widgets" },
       { label: "Technology Tutorials", to: "/portals/tech-tutorials" },
       { label: "IT Project Lists", to: "/portals/projects" },
+      { label: "Language Portal", to: "/portals/language-portal" },
       { label: "Career Portal", to: "/portals/career-portal" },
       { label: "Learning Materials", to: "/portals/learning-materials" },
       { label: "Entertainment Portal", to: "/portals/entertainment-portal" },

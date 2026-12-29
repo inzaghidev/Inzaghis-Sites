@@ -21,7 +21,6 @@ export default function Footer() {
               <p className="footer-title font-medium text-xl font-semibold text-gray-900 uppercase">
                 Portals
               </p>
-
               <ul className="mt-6 space-y-4 text-sm">
                 <li>
                   <a
@@ -31,7 +30,6 @@ export default function Footer() {
                     Widgets
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals/tech-tutorials"
@@ -40,7 +38,6 @@ export default function Footer() {
                     Technology Tutorials
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals/projects"
@@ -49,7 +46,14 @@ export default function Footer() {
                     IT Project Lists
                   </a>
                 </li>
-
+                <li>
+                  <a
+                    href="/portals/language-portal"
+                    className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
+                  >
+                    Language Portal
+                  </a>
+                </li>
                 <li>
                   <a
                     href="/portals/career-portal"
@@ -58,7 +62,6 @@ export default function Footer() {
                     Career Portal
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals/learning-materials"
@@ -67,7 +70,6 @@ export default function Footer() {
                     Learning Materials
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals/entertainment-portal"
@@ -76,7 +78,6 @@ export default function Footer() {
                     Entertainment Portal
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals/link-pages"
@@ -85,7 +86,6 @@ export default function Footer() {
                     Link Pages
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals/muslim-portal"
@@ -94,7 +94,6 @@ export default function Footer() {
                     Muslims Portal
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals/miscellaneous"
@@ -103,7 +102,6 @@ export default function Footer() {
                     Miscellaneous
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/portals"
@@ -119,7 +117,6 @@ export default function Footer() {
               <p className="footer-title font-medium text-xl font-semibold text-gray-900 uppercase">
                 Apps & Tools
               </p>
-
               <ul className="mt-6 space-y-4 text-sm">
                 <li>
                   <a
@@ -129,7 +126,6 @@ export default function Footer() {
                     Converters
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/apps/calculators"
@@ -138,7 +134,6 @@ export default function Footer() {
                     Calculators
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/apps/generators"
@@ -147,7 +142,6 @@ export default function Footer() {
                     Generators
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/apps/formatters"
@@ -156,7 +150,6 @@ export default function Footer() {
                     Formatters
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/apps/file-converter"
@@ -165,7 +158,6 @@ export default function Footer() {
                     File Converters
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/apps/utilities"
@@ -174,7 +166,6 @@ export default function Footer() {
                     Utilities
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/apps/tester-tools"
@@ -183,7 +174,6 @@ export default function Footer() {
                     Tester Tools
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/apps"
@@ -199,7 +189,6 @@ export default function Footer() {
               <p className="footer-title font-medium text-xl font-semibold text-gray-900 uppercase">
                 Networks
               </p>
-
               <ul className="mt-6 space-y-4 text-sm">
                 <li>
                   <a
@@ -209,7 +198,6 @@ export default function Footer() {
                     Inzaghi's Blog
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/inzaghis-group/inzaghis-media"
@@ -218,7 +206,6 @@ export default function Footer() {
                     Inzaghi's Media
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="#"
@@ -227,7 +214,6 @@ export default function Footer() {
                     Inzaghi's Dev
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa"
@@ -236,7 +222,6 @@ export default function Footer() {
                     Inzaghi's Archives
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="#"
@@ -245,7 +230,6 @@ export default function Footer() {
                     Inzaghi's AI
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="/networks"
@@ -261,7 +245,6 @@ export default function Footer() {
               <p className="footer-title font-medium text-xl font-semibold text-gray-900 uppercase">
                 Special Pages
               </p>
-
               <ul className="mt-6 space-y-4 text-sm">
                 <li>
                   <a
