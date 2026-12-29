@@ -29,6 +29,7 @@
                         <li><a href="<?php echo $pathToWebRoot.'/portals/widgets.php'; ?>" class="text-decoration-none">Widgets</a></li>
                         <li><a href="<?php echo $pathToWebRoot.'/portals/tech-tutorials.php'; ?>" class="text-decoration-none">Technology Tutorials</a></li>
                         <li><a href="<?php echo $pathToWebRoot.'/portals/projects.php'; ?>" class="text-decoration-none">IT Project Lists</a></li>
+                        <li><a href="<?php echo $pathToWebRoot.'/portals/language-portal.php'; ?>" class="text-decoration-none">Language Portal</a></li>
                         <li><a href="<?php echo $pathToWebRoot.'/portals/career-portal.php'; ?>" class="text-decoration-none">Career Portal</a></li>
                         <li><a href="<?php echo $pathToWebRoot.'/portals/learning-materials.php'; ?>" class="text-decoration-none">Learning Materials</a></li>
                         <li><a href="<?php echo $pathToWebRoot.'/portals/entertainment-portal.php'; ?>" class="text-decoration-none">Entertainment Portal</a></li>
@@ -73,7 +74,7 @@
                     <nav>
                         <ul>
                             <li><a href="https://inzaghiposuma.wordpress.com/blog-posts" class="text-decoration-none" target="_blank">WordPress Blog</a></li>
-                            <li><a href="https://medium.com/@izzumiposhaf29" class="text-decoration-none">Inzaghi's Sites Blog</a></li>
+                            <li><a href="https://medium.com/@izzumiposhaf29" target="_blank" class="text-decoration-none">Inzaghi's Sites Blog</a></li>
                             <li><a href="https://linktr.ee/inzaghigroup" class="text-decoration-none" target="_blank">Linktree Inzaghi's Group</a></li>
                             <li><a href="https://inzaghis-blog-aggregator.vercel.app" class="text-decoration-none text-danger" target="_blank"><b>Inzaghi's Blog Aggregator</b></a></li>
                             <li><a href="https://inzatech.poshaf.workers.dev" class="text-decoration-none text-info" target="_blank"><b>InzaTech Poshaf [NEW]</b></a></li>
