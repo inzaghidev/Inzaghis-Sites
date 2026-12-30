@@ -61,10 +61,10 @@
                         <ul>
                             <li><a href="<?php echo $pathToWebRoot.'/inzaghis-blog/'; ?>" class="text-decoration-none">Inzaghi's Blog</a></li>
                             <li><a href="<?php echo $pathToWebRoot.'/inzaghis-media/'; ?>" class="text-decoration-none">Inzaghi's Media</a></li>
-                            <li><a href="https://github.com/inzaghidev" class="text-decoration-none" target="_blank">Inzaghi's Dev (GitHub)</a></li>
-                            <li><a href="https://sites.google.com/view/inzaghis-sites" class="text-decoration-none" target="_blank">Inzaghi's Sites (Old)</a></li>
-                            <li><a href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa" class="text-decoration-none" target="_blank">Inzaghi's Archives</a></li>
-                            <li><a href="<?php echo $pathToWebRoot.'/inzaghis-ai/'; ?>" class="text-decoration-none" target="_blank">Inzaghi's AI</a></li>
+                            <li><a href="<?php echo $pathToWebRoot.'/inzaghis-dev/'; ?>" class="text-decoration-none">Inzaghi's Dev</a></li>
+                            
+                            <li><a href="<?php echo $pathToWebRoot.'/inzaghis-archives/'; ?>" class="text-decoration-none">Inzaghi's Archives</a></li>
+                            <li><a href="<?php echo $pathToWebRoot.'/inzaghis-ai/'; ?>" class="text-decoration-none">Inzaghi's AI</a></li>
                             <li><a href="<?php echo $pathToWebRoot.'/networks/'; ?>" class="text-decoration-none">Inzaghi's Group Network Lists</a></li>
                         </ul>
                     </nav>
@@ -73,6 +73,9 @@
                     <section class="footer-title">Quick Link</section>
                     <nav>
                         <ul>
+                            <li><a href="https://sites.google.com/view/inzaghis-sites" class="text-decoration-none" target="_blank">Inzaghi's Sites Old</a></li>
+                            <li><a href="https://github.com/inzaghidev" class="text-decoration-none" target="_blank">Inzaghi's Dev GitHub</a></li>
+                            <li><a href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa" class="text-decoration-none" target="_blank">Google Drive (Inzaghi's Archives)</a></li>
                             <li><a href="https://inzaghiposuma.wordpress.com/blog-posts" class="text-decoration-none" target="_blank">WordPress Blog</a></li>
                             <li><a href="https://medium.com/@izzumiposhaf29" target="_blank" class="text-decoration-none">Inzaghi's Sites Blog</a></li>
                             <li><a href="https://linktr.ee/inzaghigroup" class="text-decoration-none" target="_blank">Linktree Inzaghi's Group</a></li>
