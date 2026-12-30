@@ -208,7 +208,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="#"
+                    href="/inzaghis-group/inzaghis-dev"
                     className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
                   >
                     Inzaghi's Dev
@@ -216,7 +216,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa"
+                    href="/inzaghis-group/inzaghis-archives"
                     className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
                   >
                     Inzaghi's Archives
@@ -224,7 +224,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="#"
+                    href="/inzaghis-group/inzaghis-ai"
                     className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
                   >
                     Inzaghi's AI
@@ -290,6 +290,33 @@ export default function Footer() {
               <ul className="mt-6 space-y-4 text-sm">
                 <li>
                   <a
+                    href="https://sites.google.com/view/inzaghis-sites"
+                    target="_blank"
+                    className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
+                  >
+                    Inzaghi's Sites Old
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/inzaghidev"
+                    target="_blank"
+                    className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
+                  >
+                    Inzaghi's Dev GitHub
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://drive.google.com/drive/folders/1gAMLO2AdXqsp75ymexKwXllKbLMTfhxa"
+                    target="_blank"
+                    className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
+                  >
+                    Google Drive (Inzaghi's Archives)
+                  </a>
+                </li>
+                <li>
+                  <a
                     href="https://inzaghiposuma.wordpress.com/blog-posts"
                     target="_blank"
                     className="text-gray-700 transition hover:text-blue-600! hover:opacity-75"
@@ -315,6 +342,14 @@ export default function Footer() {
                     Linktree Inzaghi's Group
                   </a>
                 </li>
+              </ul>
+            </div>
+
+            <div className="col-span-2 sm:col-span-1">
+              <p className="footer-title font-medium text-xl font-semibold text-gray-900 uppercase">
+                Mirror Links
+              </p>
+              <ul className="mt-6 space-y-4 text-sm">
                 <li>
                   <a
                     href="https://inzaghis-blog-aggregator.vercel.app"

@@ -188,7 +188,7 @@ export default function Navbar() {
         </Link>
 
         <nav
-          className={`siteNavLinks flex flex-1 items-center justify-center gap-1 max-[1024px]:absolute max-[1024px]:top-[calc(100%+8px)] max-[1024px]:right-4 max-[1024px]:left-4 max-[1024px]:max-h-[calc(100vh-88px)] max-[1024px]:overflow-auto max-[1024px]:rounded-2xl max-[1024px]:border max-[1024px]:border-slate-200 max-[1024px]:bg-white max-[1024px]:p-2.5 max-[1024px]:shadow-[0_16px_30px_rgba(15,23,42,0.14)] ${mobileOpen ? "mobileOpen max-[1024px]:block" : "max-[1024px]:hidden"}`}
+          className={`siteNavLinks flex flex-1 items-center justify-center gap-1 max-[1024px]:absolute max-[1024px]:top-[calc(100%+8px)] max-[1024px]:right-4 max-[1024px]:left-4 max-[1024px]:max-h-[calc(100vh-88px)] max-[1024px]:overflow-auto max-[1024px]:rounded-2xl max-[1024px]:border max-[1024px]:border-slate-200 max-[1024px]:bg-[#f9fcf9]/95 max-[1024px]:dark-mode:bg-[#222522] max-[1024px]:p-2.5 max-[1024px]:shadow-[0_16px_30px_rgba(15,23,42,0.14)] ${mobileOpen ? "mobileOpen max-[1024px]:block" : "max-[1024px]:hidden"}`}
           aria-label="Main navigation"
         >
           <Link
@@ -223,7 +223,7 @@ export default function Navbar() {
                   <Chevron open={open} />
                 </button>
                 {open && (
-                  <div className="siteNavDropdown absolute top-[calc(100%+10px)] left-0 min-w-[210px] rounded-2xl border border-slate-200 bg-[rgba(255,255,255,0.98)] p-2 shadow-[0_16px_30px_rgba(15,23,42,0.14)] max-[1024px]:static max-[1024px]:my-[4px_0_8px] max-[1024px]:min-w-0 max-[1024px]:rounded-[10px] max-[1024px]:bg-slate-50 max-[1024px]:p-[5px] max-[1024px]:shadow-none">
+                  <div className="siteNavDropdown absolute top-[calc(100%+10px)] left-0 min-w-[210px] rounded-2xl border border-slate-200 bg-[#f9fcf9]/95 dark-mode:bg-[#222522] p-2 shadow-[0_16px_30px_rgba(15,23,42,0.14)] max-[1024px]:static max-[1024px]:my-[4px_0_8px] max-[1024px]:min-w-0 max-[1024px]:rounded-[10px] max-[1024px]:bg-[#f9fcf9]/95 max-[1024px]:dark-mode:bg-[#222522] max-[1024px]:p-[5px] max-[1024px]:shadow-none">
                     {menu.items.map((item) => (
                       <NavItem
                         item={item}
