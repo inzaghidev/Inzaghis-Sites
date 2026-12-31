@@ -40,6 +40,12 @@ class Portal
                 "../portals/it-project-lists"
             ),
             new self(
+                "Language Portal",
+                "../assets/images/language-portal-by-portals.png",
+                "Merupakan kumpulan dari berbagai macam Portal Belajar Bahasa Asing dan Kumpulan Kamus Terjemahan Kosakata.",
+                "../portals/language-portal"
+            ),
+            new self(
                 "Career Portal",
                 "../assets/images/career-portal-by-portals.png",
                 "Merupakan kumpulan dari pertanyaan-pertanyaan Wawancara seperti Wawancara Kerja, Magang, User Interview, Wawancara Teknis (Technical Interview), dan lain-lain.",

@@ -274,6 +274,13 @@
             link: "../portals/projects",
           },
           {
+            name: "Language Portal",
+            imgSrc: "../assets/images/language-portal-by-portals.png",
+            description:
+              "Merupakan kumpulan dari berbagai macam Portal Belajar Bahasa Asing dan Kumpulan Kamus Terjemahan Kosakata.",
+            link: "../portals/language-portal",
+          },
+          {
             name: "Career Portal",
             imgSrc: "../assets/images/career-portal-by-portals.png",
             description:
