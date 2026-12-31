@@ -49,6 +49,12 @@
                 "link" => "../portals/projects.php"
             ],
             [
+                "name" => "Language Portal",
+                "imgSrc" => "../assets/images/language-portal-by-portals.png",
+                "description" => "Merupakan kumpulan dari berbagai macam Portal Belajar Bahasa Asing dan Kumpulan Kamus Terjemahan Kosakata.",
+                "link" => "../portals/language-portal.php"
+            ],
+            [
                 "name" => "Career Portal",
                 "imgSrc" => "../assets/images/career-portal-by-portals.png",
                 "description" => "Merupakan kumpulan dari pertanyaan-pertanyaan Wawancara seperti Wawancara Kerja, Magang, User Interview, Wawancara Teknis (Technical Interview), dan lain-lain.",
