@@ -2,131 +2,8 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import { ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-
-const portalsData = [
-  {
-    name: "Widgets",
-    imgSrc: "/images/widgets-by-portals.png",
-    description:
-      "Merupakan kumpulan Widget Serbaguna untuk Anda yang membutuhkan Informasi seakurat mungkin. Widget di sini juga termasuk yang sedang heboh saat ini.",
-    link: "/portals/widgets",
-  },
-  {
-    name: "Technology Tutorials",
-    imgSrc: "/images/tech-tutorials-by-portals.png",
-    description:
-      "Merupakan kumpulan dari berbagai macam Teknologi apapun dalam bidang IT, dan sebagai Pembelajaran untuk berbagai macam Teknologi IT apapun seperti Pemrograman, Aplikasi, Ilmu Komputer, Analisis Data, dan lainnya.",
-    link: "/portals/tech-tutorials",
-  },
-  {
-    name: "IT Project Lists",
-    imgSrc: "/images/it-project-lists-by-portals.png",
-    description:
-      "Merupakan kumpulan dari berbagai macam Proyek apapun dalam bidang IT seperti Pemrograman, Aplikasi, UI/UX, Analisis Data, AI/ML, IoT, dan lainnya.",
-    link: "/portals/projects",
-  },
-  {
-    name: "Career Portal",
-    imgSrc: "/images/career-portal-by-portals.png",
-    description:
-      "Merupakan kumpulan dari pertanyaan-pertanyaan Wawancara seperti Wawancara Kerja, Magang, User Interview, Wawancara Teknis (Technical Interview), dan lain-lain.",
-    link: "/portals/career-portal",
-  },
-  {
-    name: "Learning Materials",
-    imgSrc: "/images/learning-materials-by-portals.png",
-    description:
-      "Merupakan bagian untuk kumpulan Materi Pembelajaran, khususnya untuk Materi Pelajaran Sekolah (Untuk SMA) dan Materi Perkuliahan (Teknik InformatiKa dan Umum/MKDU). Pada Portal ini juga menyediakan berbagai macam Kumpulan Materi dan Pertanyaan untuk persiapan Tugas Akhir seperti Skripsi, Tesis, dan Disertasi.",
-    link: "/portals/learning-materials",
-  },
-  {
-    name: "Entertainment Portal",
-    imgSrc: "/images/entertainment-portal-by-portals.png",
-    description:
-      "Merupakan Portal untuk Pusat Hiburan seperti Kumpulan Video dan Live Streaming di YouTube, Kumpulan Akun-akun Media Sosial, hingga Kumpulan Playlist Lagu seperti Spotify.",
-    link: "/portals/entertainment-portal",
-  },
-  {
-    name: "Link Pages",
-    imgSrc: "/images/link-pages-by-portals.png",
-    description:
-      "Merupakan kumpulan dari Tautan/Link yang berasal dari Situs Berita, Link Google, YouTube, GitHub, dan lainnya.",
-    link: "/portals/link-pages",
-  },
-  {
-    name: "Muslims Portal",
-    imgSrc: "/images/muslim-portal-by-portals.png",
-    description:
-      "Merupakan Portal untuk Kumpulan Pusat Keagamaan dan Peribadatan Islam, seperti Jadwal Shalat & Puasa, Kalender Hijriah, Kompas Arah Kiblat, hingga Al-Qur'an Digital.",
-    link: "/portals/muslim-portal",
-  },
-  {
-    name: "Miscellaneous",
-    imgSrc: "/images/miscellaneous-by-portals.png",
-    description:
-      "Merupakan Halaman lainnya yang tidak termasuk dari Kategori di Portal ini, dan juga tersedia untuk Halaman apa saja.",
-    link: "/portals/miscellaneous",
-  },
-  {
-    name: "Lorem Ipsum",
-    imgSrc: "https://via.placeholder.com/700x400",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius adipisci dicta dignissimos neque animi ea, veritatis, provident hic consequatur ut esse! Commodi ea consequatur accusantium, beatae qui deserunt tenetur ipsa.",
-    link: "#",
-  },
-];
-
-const appsData = [
-  {
-    name: "Converters",
-    imgSrc: "/images/converters-by-pages-apps.png",
-    description:
-      "Merupakan portal untuk Aplikasi Konverter seperti Konversi Suhu, Massa (Berat), Panjang, Sistem Bilangan, dan lain-lain. Sebagian dari Aplikasi Konverter ini akan sedikit menggunakan API.",
-    link: "/apps/converters",
-  },
-  {
-    name: "Calculators",
-    imgSrc: "/images/calculators-by-pages-apps.png",
-    description:
-      "Merupakan kumpulan dari beberapa jenis Kalkulator seperti Kalkulator Sederhana, Ilmiah, Matematika, Kesehatan, Keuangan, hingga Kalkulator untuk Keseharian.",
-    link: "/apps/calculators",
-  },
-  {
-    name: "Generators",
-    imgSrc: "/images/generators-by-pages-apps.png",
-    description:
-      "Merupakan Aplikasi untuk membuat dan mengenerasi sesuatu seperti Text Generator hingga Image Generator, dan dapat dibuat secara acak.",
-    link: "/apps/generators",
-  },
-  {
-    name: "Formatters",
-    imgSrc: "/images/formatters-by-pages-apps.png",
-    description:
-      "Merupakan Aplikasi untuk melakukan Formatting seperti XML, JSON, dll, hingga melakukan Pemformatan apapun.",
-    link: "/apps/formatters",
-  },
-  {
-    name: "File Converter",
-    imgSrc: "/images/file-converters-by-pages-apps.png",
-    description:
-      "Merupakan portal untuk melakukan konversi format File apapun seperti JPG, PNG, DOCX, PDF, PPT, hingga TXT.",
-    link: "/apps/file-converter",
-  },
-  {
-    name: "Utilities",
-    imgSrc: "/images/utilities-by-pages-apps.png",
-    description:
-      "Merupakan portal untuk berbagai kumpulan Aplikasi untuk Utilitas atau kebutuhan sehari-hari seperti Pencarian IP Address, SSL Checker, Website Status Checker, Find and Replace, dan lainnya.",
-    link: "/apps/utilities",
-  },
-  {
-    name: "Tester Tools",
-    imgSrc: "/images/tester-tools-by-pages-apps.png",
-    description:
-      "Merupakan Aplikasi untuk Alat Uji Coba dan Simulator Online seperti Keyboard Tester, Mouse Tester, Sound Tester, dan lainnya.",
-    link: "/apps/tester-tools",
-  },
-];
+import AppsData from "../data/AppsData";
+import PortalData from "../data/PortalData";
 
 function CarouselSlider({ items, prefix, title, description, linkUrl }) {
   const viewportRef = useRef(null);
@@ -645,14 +522,14 @@ export default function Home() {
           prefix="portals"
           title="Portals"
           description="Portals merupakan Halaman Portal yang tersedia untuk berbagai kebutuhan apapun seperti Widgets, Tutorial Teknologi, Materi Pembelajaran, dan lainnya."
-          items={portalsData}
+          items={PortalData}
           linkUrl="/portals"
         />
         <CarouselSlider
           prefix="apps"
           title="Apps"
           description="Pages Apps merupakan Halaman Aplikasi yang tersedia untuk berbagai kebutuhan. Pages Apps menyediakan berbagai Portal seperti Konverter, Kalkulator, Generator, Formatter, dan lainnya."
-          items={appsData}
+          items={AppsData.filter((app) => app.showOnHome !== false)}
           linkUrl="/apps"
         />
         <section className="inzaghis-blog-home">

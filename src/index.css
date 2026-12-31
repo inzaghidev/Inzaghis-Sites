@@ -3060,3 +3060,286 @@ svg:not(:root) {
   background-color: #2563eb;
   border-radius: 9999px;
 }
+
+/* Shared Apps and Portals card presentation */
+.data-card {
+  min-height: 220px;
+  border-radius: 0.75rem;
+  background-color: #fff;
+}
+
+.data-card-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 220px;
+  padding: 1rem;
+  text-align: center;
+  background: #fbeaea;
+  overflow: hidden;
+}
+
+.data-card-image {
+  width: 180px;
+  height: 115px;
+  object-fit: contain;
+  object-position: center;
+  margin: 0;
+}
+
+.data-card-content {
+  min-width: 0;
+  padding: 1.25rem 1.5rem;
+}
+
+.data-card-title {
+  margin: 0 0 0.65rem;
+  color: #15803d;
+  line-height: 1.2;
+}
+
+.data-card-description {
+  color: #64748b;
+  line-height: 1.55;
+}
+
+.data-card-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 92px;
+  color: #fff;
+  background-color: #2563eb;
+}
+
+.data-card-button:hover {
+  color: #fff;
+  background-color: #1d4ed8;
+}
+
+.app-navigation-link {
+  display: inline-flex;
+  align-items: center;
+}
+
+.data-card-content a.data-card-button {
+  display: inline-flex;
+  width: max-content;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 2rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background-color: #2563eb;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 15%);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.data-card-content a.data-card-button:hover,
+.data-card-content a.data-card-button:focus-visible {
+  background-color: #1d4ed8;
+  color: #fff;
+}
+
+.apps-card-grid {
+  width: 100%;
+  max-width: 1600px;
+  grid-template-columns: minmax(0, 1fr);
+  margin-inline: auto;
+}
+
+.app-card-shell {
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: rgb(203 213 225 / 20%);
+}
+
+.app-card {
+  min-width: 0;
+  min-height: 0;
+}
+
+.app-card-visual {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  aspect-ratio: 1200 / 768;
+  background: #fde2ea;
+  overflow: hidden;
+}
+
+.app-card-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.app-card-content {
+  width: 100%;
+  min-height: 0;
+  padding: 1rem;
+}
+
+.app-theme-calculators {
+  background: #fff7e6;
+}
+
+.app-theme-generators {
+  background: #fff7c7;
+}
+
+.app-theme-formatters {
+  background: #eeeaff;
+}
+
+.app-theme-file-converter,
+.app-theme-utilities,
+.app-theme-tester-tools,
+.app-theme-coming-soon {
+  background: #eaf4f8;
+}
+
+.data-card-placeholder {
+  display: grid;
+  width: 100px;
+  height: 100px;
+  place-items: center;
+  margin: auto;
+  border-radius: 9999px;
+  background: #e2e8f0;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.portals-card-grid {
+  max-width: 1120px;
+}
+
+.portal-card {
+  min-height: 210px;
+}
+
+.portal-card-visual {
+  position: relative;
+  flex: 0 0 30%;
+  min-height: 210px;
+  padding: 0;
+  background: #fbeaea;
+}
+
+.portal-card-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.portal-theme-tutorials {
+  background: #10222a;
+}
+
+.portal-theme-tutorials .data-card-label,
+.portal-theme-tutorials .data-card-brand {
+  color: #fff;
+}
+
+.portal-card-content {
+  width: 66%;
+}
+
+@media (max-width: 767px) {
+  .portal-card {
+    min-height: 0;
+  }
+
+  .portal-card-visual,
+  .portal-card-content {
+    width: 100%;
+  }
+
+  .portal-card-visual {
+    min-height: 180px;
+  }
+
+  .portal-card-visual {
+    flex-basis: auto;
+    aspect-ratio: 1200 / 768;
+  }
+
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .apps-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-card {
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 220px;
+  }
+
+  .app-card-visual {
+    flex: 0 0 25%;
+    width: 25%;
+    aspect-ratio: auto;
+  }
+
+  .app-card-content {
+    flex: 1;
+    width: 75%;
+    padding: 1rem;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .apps-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .apps-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .app-card {
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 250px;
+  }
+
+  .app-card-visual {
+    flex: 0 0 38%;
+    width: 38%;
+    aspect-ratio: auto;
+  }
+
+  .app-card-content {
+    flex: 1;
+    width: 62%;
+    padding: 1.25rem;
+  }
+}
